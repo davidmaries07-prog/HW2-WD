@@ -1,9 +1,8 @@
-/* --- 1. VARIABILE ȘI RESET --- */
 :root {
-    --cv-blue: #3554d8;      /* Albastru principal din CV [cite: 1] */
-    --accent-blue: #081444;  /* Ton închis pentru elemente de accent */
-    --text-main: #2d3436;    /* Culoare text principal */
-    --light-bg: #f9f9fb;     /* Fundal pagină */
+    --cv-blue: #3554d8;      
+    --accent-blue: #081444;  
+    --text-main: #2d3436;    
+    --light-bg: #f9f9fb;     
     --white: #ffffff;
     --border-color: #e0e0e0;
     --shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
@@ -11,7 +10,7 @@
 }
 
 * {
-    box-sizing: border-box; /* Cerință core box-model */
+    box-sizing: border-box; 
     margin: 0;
     padding: 0;
 }
@@ -23,7 +22,7 @@ body {
     background-color: var(--light-bg);
 }
 
-/* --- 2. ACCESSIBILITATE (HW1 & HW2) --- */
+
 .skip-link {
     position: absolute;
     top: -100px;
@@ -40,7 +39,6 @@ body {
     top: 0;
 }
 
-/* --- 3. LANDMARKS (Header, Nav, Footer) --- */
 header {
     background-color: var(--cv-blue);
     color: var(--white);
@@ -65,7 +63,6 @@ nav {
     z-index: 500;
 }
 
-/* Flexbox pentru navigație */
 nav ul {
     list-style: none;
     display: flex;
@@ -86,7 +83,6 @@ nav ul li a:hover {
     text-decoration: underline;
 }
 
-/* --- 4. STRUCTURA PAGINII (Main & Sections) --- */
 main {
     max-width: 1100px;
     margin: 30px auto;
@@ -110,7 +106,6 @@ h2 {
     margin-bottom: 1.5rem;
 }
 
-/* --- 5. RESPONSIVE GRID & CARDS (Overview Page - HW2) --- */
 .overview-grid {
     display: grid;
     grid-template-columns: 1fr; /* Mobile-first */
@@ -135,13 +130,12 @@ h2 {
     transform: translateY(-5px);
 }
 
-/* Card stilizat diferit - Cerință HW2 */
+/*diff stil*/
 .featured-card {
     border: 2px solid var(--cv-blue);
     background-color: #f0f4ff;
 }
 
-/* Flexbox pentru profil și tag-uri */
 .profile-flex, .skills-flex {
     display: flex;
     flex-direction: column;
@@ -157,7 +151,6 @@ h2 {
     font-weight: bold;
 }
 
-/* --- 6. TABEL (Skills Page - HW1 & HW2) --- */
 table {
     width: 100%;
     border-collapse: collapse;
@@ -176,7 +169,6 @@ td {
     border-bottom: 1px solid var(--border-color);
 }
 
-/* Selector :nth-child - Cerință HW2 */
 tbody tr:nth-child(even) {
     background-color: #f8f9fa;
 }
@@ -185,7 +177,7 @@ tbody tr:hover {
     background-color: #e8f0fe;
 }
 
-/* --- 7. FORMULAR (Contact Page - HW1) --- */
+
 fieldset {
     border: 2px solid var(--border-color);
     padding: 25px;
@@ -227,7 +219,7 @@ button:hover {
     background-color: var(--accent-blue);
 }
 
-/* --- 8. DIGITAL CARD (Specific Styles - HW2) --- */
+
 .card {
     background: white;
     max-width: 350px;
@@ -257,7 +249,6 @@ button:hover {
     margin-top: 10px;
 }
 
-/* --- 9. MEDIA QUERIES (HW2) --- */
 @media (min-width: 768px) {
     .overview-grid {
         grid-template-columns: 2fr 1fr;
@@ -284,7 +275,6 @@ button:hover {
     }
 }
 
-/* --- 10. FOOTER --- */
 footer {
     text-align: center;
     padding: 40px 0;

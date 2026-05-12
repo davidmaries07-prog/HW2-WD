@@ -1,18 +1,15 @@
-// chatbot.js
-
-// 1. Question Bank (Array of Objects)
 const questionBank = [
     { 
         keyword: "skills", 
-        answer: "David's technical stack includes Python, C/C++, TypeScript, and React Native." // [cite: 9, 10, 11, 12]
+        answer: "David's technical stack includes Python, C/C++, TypeScript, and React Native." 
     },
     { 
         keyword: "education", 
-        answer: "He is currently a first-year student at WUT Timisoara, pursuing a BS in Artificial Intelligence." // [cite: 30]
+        answer: "He is currently a first-year student at WUT Timisoara, pursuing a BS in Artificial Intelligence." 
     },
     { 
         keyword: "projects", 
-        answer: "Key projects: 'The Volunteer' (React Native), 'CTF Tool Automation' (Python), and a 'Food Delivery System' (C)." // [cite: 34, 39, 44]
+        answer: "Key projects: 'The Volunteer' (React Native), 'CTF Tool Automation' (Python), and a 'Food Delivery System' (C)." 
     }
 ];
 
@@ -33,20 +30,17 @@ function addMessage(text, sender) {
     chatWindow.scrollTop = chatWindow.scrollHeight;
 }
 
-// 3. Form Submit Event Handling
 chatForm.addEventListener('submit', function(e) {
     e.preventDefault();
     
     const query = userInput.value.toLowerCase().trim();
     if (!query) return;
 
-    // Display user message
     addMessage(userInput.value, 'user');
     
-    // Clear input
+    // clear input
     userInput.value = '';
 
-    // Simple matching logic
     let botResponse = "I am sorry, I don't understand that. Try 'skills', 'education', or 'projects'.";
     
     for (let item of questionBank) {
@@ -56,7 +50,7 @@ chatForm.addEventListener('submit', function(e) {
         }
     }
 
-    // Delay bot response for realism
+    // delay raspunsuri
     setTimeout(() => {
         addMessage(botResponse, 'bot');
     }, 500);
