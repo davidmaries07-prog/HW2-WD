@@ -1,0 +1,84 @@
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 70vh; 
+    background-color: transparent; 
+}
+
+.links a {
+    text-decoration: none;
+    font-weight: bold;
+    display: block;
+    margin: 10px 0;
+    transition: all 0.3s ease;
+}
+
+
+
+.card {
+    background-color: #ffffff;
+    width: 320px;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    margin: 20px auto;
+}
+
+.name {
+    color: #1a2a6c; 
+    font-size: 24px;
+    margin: 15px 0 5px 0;
+    letter-spacing: 0.5px;
+}
+
+.profile-img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #1a2a6c;
+}
+
+.subtitle {
+    color: #7f8c8d;
+    font-size: 14px;
+    margin: 0;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.year {
+    color: #95a5a6;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+
+
+#email-link {
+    color: #0052cc;
+}
+
+#email-link:hover {
+    color: #1a2a6c;
+    text-decoration: underline;
+}
+
+#github-link {
+    background-color: #1a2a6c;
+    color: #ffffff !important; /* Forțăm culoarea albă pe buton */
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+#github-link:hover {
+    background-color: #0052cc;
+    transform: translateY(-2px);
+}
+
+#card-container {
+    border-top: 8px solid #1a2a6c;
+}

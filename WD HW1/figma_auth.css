@@ -1,0 +1,229 @@
+/* Desktop - 1 */
+
+position: relative;
+width: 1440px;
+height: 1024px;
+
+background: #FFFFFF;
+
+
+/* Rectangle 1 */
+
+position: absolute;
+width: 1245px;
+height: 782px;
+left: calc(50% - 1245px/2 - 0.5px);
+top: calc(50% - 782px/2);
+
+background: linear-gradient(270deg, #3554D8 0%, #1C2C72 100%);
+border-radius: 40px;
+
+
+/* Component 1 */
+
+position: absolute;
+width: 519px;
+height: 616px;
+left: 744px;
+top: 210px;
+
+
+
+/* Rectangle 2 */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+background: #FFFFFF;
+box-shadow: 0px 5px 6px 3px rgba(0, 0, 0, 0.25);
+border-radius: 40px;
+
+
+/* Log In */
+
+position: absolute;
+left: 25.24%;
+right: 23.12%;
+top: 16.72%;
+bottom: 74.51%;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 700;
+font-size: 36px;
+line-height: 44px;
+text-align: center;
+
+color: #3554D8;
+
+
+
+/* E-mail adress: */
+
+position: absolute;
+left: 15.8%;
+right: 32.56%;
+top: 30.03%;
+bottom: 65.1%;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 600;
+font-size: 16px;
+line-height: 19px;
+
+color: #000000;
+
+
+
+/* Password: */
+
+position: absolute;
+left: 15.8%;
+right: 32.56%;
+top: 45.62%;
+bottom: 49.51%;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 600;
+font-size: 16px;
+line-height: 19px;
+
+color: #000000;
+
+
+
+/* Rectangle 3 */
+
+box-sizing: border-box;
+
+position: absolute;
+left: 12.52%;
+right: 12.33%;
+top: 34.58%;
+bottom: 58.77%;
+
+background: linear-gradient(180deg, #FFFFFF 0%, #D1D1D1 100%);
+border: 1.5px solid #3554D8;
+border-radius: 20px;
+
+
+/* Rectangle 4 */
+
+box-sizing: border-box;
+
+position: absolute;
+left: 12.52%;
+right: 12.33%;
+top: 50%;
+bottom: 43.34%;
+
+background: linear-gradient(180deg, #FFFFFF 0%, #CDCDCD 100%);
+border: 1.5px solid #3554D8;
+border-radius: 20px;
+
+
+/* Rectangle 5 */
+
+position: absolute;
+left: 31.79%;
+right: 31.79%;
+top: 61.85%;
+bottom: 32.47%;
+
+background: #3554D8;
+box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.25);
+border-radius: 20px;
+
+
+/* Submit */
+
+position: absolute;
+left: 24.28%;
+right: 24.08%;
+top: 63.31%;
+bottom: 33.12%;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 600;
+font-size: 16px;
+line-height: 19px;
+text-align: center;
+
+color: #FFFFFF;
+
+
+
+/* Forgot password? */
+
+position: absolute;
+left: 25.05%;
+right: 23.31%;
+top: 74.35%;
+bottom: 22.08%;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 300;
+font-size: 16px;
+line-height: 19px;
+text-align: center;
+text-decoration-line: underline;
+
+color: #000000;
+
+
+
+/* Group 1 */
+
+position: absolute;
+width: 439px;
+height: 148px;
+left: 193px;
+top: calc(50% - 148px/2);
+
+
+
+/* Welcome back, */
+
+position: absolute;
+width: 439px;
+height: 75px;
+left: 193px;
+top: 438px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 900;
+font-size: 48px;
+line-height: 58px;
+text-align: center;
+
+color: #FFFFFF;
+
+text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+
+
+/* Mărieș David */
+
+position: absolute;
+width: 439px;
+height: 75px;
+left: 193px;
+top: 511px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 900;
+font-size: 48px;
+line-height: 58px;
+text-align: center;
+
+color: #FFFFFF;
+
+text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);

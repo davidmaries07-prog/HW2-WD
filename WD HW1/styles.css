@@ -1,0 +1,294 @@
+/* --- 1. VARIABILE ȘI RESET --- */
+:root {
+    --cv-blue: #3554d8;      /* Albastru principal din CV [cite: 1] */
+    --accent-blue: #081444;  /* Ton închis pentru elemente de accent */
+    --text-main: #2d3436;    /* Culoare text principal */
+    --light-bg: #f9f9fb;     /* Fundal pagină */
+    --white: #ffffff;
+    --border-color: #e0e0e0;
+    --shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    --transition: all 0.3s ease;
+}
+
+* {
+    box-sizing: border-box; /* Cerință core box-model */
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    color: var(--text-main);
+    background-color: var(--light-bg);
+}
+
+/* --- 2. ACCESSIBILITATE (HW1 & HW2) --- */
+.skip-link {
+    position: absolute;
+    top: -100px;
+    left: 0;
+    background: var(--cv-blue);
+    color: white;
+    padding: 10px;
+    z-index: 1000;
+    text-decoration: none;
+    transition: top 0.3s;
+}
+
+.skip-link:focus {
+    top: 0;
+}
+
+/* --- 3. LANDMARKS (Header, Nav, Footer) --- */
+header {
+    background-color: var(--cv-blue);
+    color: var(--white);
+    padding: 3rem 1rem;
+    text-align: center;
+    border-bottom: 5px solid var(--accent-blue);
+}
+
+header h1 {
+    font-size: 2.5rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 0.5rem;
+}
+
+nav {
+    background: var(--white);
+    border-bottom: 1px solid var(--border-color);
+    padding: 10px 0;
+    position: sticky;
+    top: 0;
+    z-index: 500;
+}
+
+/* Flexbox pentru navigație */
+nav ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: var(--cv-blue);
+    font-weight: 600;
+    transition: var(--transition);
+}
+
+nav ul li a:hover {
+    color: var(--accent-blue);
+    text-decoration: underline;
+}
+
+/* --- 4. STRUCTURA PAGINII (Main & Sections) --- */
+main {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+section {
+    padding: 30px;
+    margin-bottom: 25px;
+    background: var(--white);
+    box-shadow: var(--shadow);
+    border-radius: 8px;
+}
+
+h2 {
+    color: var(--cv-blue);
+    border-left: 5px solid var(--cv-blue);
+    padding-left: 15px;
+    text-transform: uppercase;
+    font-size: 1.4rem;
+    margin-bottom: 1.5rem;
+}
+
+/* --- 5. RESPONSIVE GRID & CARDS (Overview Page - HW2) --- */
+.overview-grid {
+    display: grid;
+    grid-template-columns: 1fr; /* Mobile-first */
+    gap: 25px;
+}
+
+.cards-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.project-card {
+    border: 1px solid var(--border-color);
+    padding: 20px;
+    border-radius: 8px;
+    background: var(--white);
+    transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Card stilizat diferit - Cerință HW2 */
+.featured-card {
+    border: 2px solid var(--cv-blue);
+    background-color: #f0f4ff;
+}
+
+/* Flexbox pentru profil și tag-uri */
+.profile-flex, .skills-flex {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.skill-tag {
+    background: var(--cv-blue);
+    color: white;
+    padding: 5px 12px;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+/* --- 6. TABEL (Skills Page - HW1 & HW2) --- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+th {
+    background-color: var(--cv-blue);
+    color: white;
+    padding: 15px;
+    text-align: left;
+}
+
+td {
+    padding: 12px 15px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+/* Selector :nth-child - Cerință HW2 */
+tbody tr:nth-child(even) {
+    background-color: #f8f9fa;
+}
+
+tbody tr:hover {
+    background-color: #e8f0fe;
+}
+
+/* --- 7. FORMULAR (Contact Page - HW1) --- */
+fieldset {
+    border: 2px solid var(--border-color);
+    padding: 25px;
+    border-radius: 10px;
+}
+
+legend {
+    font-weight: bold;
+    color: var(--cv-blue);
+    padding: 0 10px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    background-color: var(--cv-blue);
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background-color: var(--accent-blue);
+}
+
+/* --- 8. DIGITAL CARD (Specific Styles - HW2) --- */
+.card {
+    background: white;
+    max-width: 350px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    border-top: 8px solid var(--cv-blue);
+}
+
+.profile-img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid var(--cv-blue);
+    margin-bottom: 15px;
+}
+
+#github-link {
+    background-color: var(--cv-blue);
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    display: block;
+    margin-top: 10px;
+}
+
+/* --- 9. MEDIA QUERIES (HW2) --- */
+@media (min-width: 768px) {
+    .overview-grid {
+        grid-template-columns: 2fr 1fr;
+    }
+
+    .profile-summary {
+        grid-column: 1 / span 2;
+    }
+
+    .cards-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .profile-flex, .skills-flex {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+}
+
+@media (min-width: 1024px) {
+    .cards-container {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+/* --- 10. FOOTER --- */
+footer {
+    text-align: center;
+    padding: 40px 0;
+    background-color: var(--cv-blue);
+    color: white;
+    margin-top: 50px;
+}
